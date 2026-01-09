@@ -1,0 +1,58 @@
+/* Root container should not restrict layout */
+#root {
+  min-height: 100vh;
+}
+
+/* ------------------ Demo Logo Styles (Safe) ------------------ */
+
+.logo {
+  height: 6rem;
+  padding: 1.5rem;
+  will-change: filter;
+  transition: filter 300ms ease;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 1.5rem rgba(100, 108, 255, 0.6));
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 1.5rem rgba(97, 218, 251, 0.6));
+}
+
+/* ------------------ Animation ------------------ */
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .logo.spin {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ------------------ Utility Styles ------------------ */
+
+.card {
+  padding: 1.5rem;
+}
+
+.read-the-docs {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* ------------------ Responsive Helpers ------------------ */
+
+@media (max-width: 768px) {
+  .logo {
+    height: 4.5rem;
+    padding: 1rem;
+  }
+}
